@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Two Pointers, Sorting
 # Link     : https://leetcode.com/problems/3sum-closest/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12000000 (beats 0%)
+# Runtime  : 471 ms (beats 43%)
+# Memory   : 12056000 (beats 87%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
