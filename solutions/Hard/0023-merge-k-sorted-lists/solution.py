@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort
 # Link     : https://leetcode.com/problems/merge-k-sorted-lists/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12084000 (beats 0%)
+# Runtime  : 18 ms (beats 49%)
+# Memory   : 17880000 (beats 83%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
