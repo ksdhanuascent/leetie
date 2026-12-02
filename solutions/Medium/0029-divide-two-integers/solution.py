@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Math, Bit Manipulation
 # Link     : https://leetcode.com/problems/divide-two-integers/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12096000 (beats 0%)
+# Runtime  : 3 ms (beats 18%)
+# Memory   : 12116000 (beats 66%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
