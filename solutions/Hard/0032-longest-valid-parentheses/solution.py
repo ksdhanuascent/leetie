@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : String, Dynamic Programming, Stack, Bracket Sequences
 # Link     : https://leetcode.com/problems/longest-valid-parentheses/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12240000 (beats 0%)
+# Runtime  : 17 ms (beats 96%)
+# Memory   : 13184000 (beats 89%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
