@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Two Pointers
 # Link     : https://leetcode.com/problems/next-permutation/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12136000 (beats 0%)
+# Runtime  : 0 ms (beats 100%)
+# Memory   : 12248000 (beats 37%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
