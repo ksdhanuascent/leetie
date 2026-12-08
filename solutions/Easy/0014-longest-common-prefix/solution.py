@@ -3,8 +3,8 @@
 # Difficulty: Easy
 # Tags     : Array, String, Trie
 # Link     : https://leetcode.com/problems/longest-common-prefix/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 12056000 (beats 0%)
+# Runtime  : 1 ms (beats 52%)
+# Memory   : 12256000 (beats 61%)
 # Language : python
 # Copyright: (c) 2026 ksdhanuascent. All rights reserved.
 # Synced by: leetie
